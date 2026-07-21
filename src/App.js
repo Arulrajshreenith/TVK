@@ -35,7 +35,7 @@ const App = () => {
 
         {/* Header */}
         <div className="header">
-          <h1 className="title">TVK Account Managements</h1>
+          <h1 className="title">TVK Account Managementsss</h1>
           <p className="subtitle">Tamil Nadu Vetri Kazhagam · Salem West</p>
         </div>
 
